@@ -1,0 +1,15 @@
+{"timestamp":"2026-03-18T20:45:19.452990Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1830. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-18T20:45:21.972114Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-18T20:45:21.984699Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_2.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-18T20:45:23.230428Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_2.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-18T20:45:23.231984Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_2.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-18T20:45:23.546921Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:23.550456Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:23.554315Z","level":"info","event":"Current task name:upload_to_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:23.555954Z","level":"info","event":"Dag name:dag_taskflow","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:26.832843Z","level":"info","event":"Levi","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:32.225688Z","level":"info","event":"Signals exported to S3 successfully","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:32.245977Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-18T20:45:32.327063Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:32.328682Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-18T20:45:32.330768Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): upload_to_s3>","logger":"task.stdout"}

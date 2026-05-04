@@ -1,0 +1,14 @@
+{"timestamp":"2026-03-20T21:42:39.934676Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 663. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-20T21:42:40.772698Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-20T21:42:40.776651Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_3.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-20T21:42:41.077682Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_3.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-20T21:42:41.078124Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_3.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-20T21:42:48.862473Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:48.863686Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:48.864823Z","level":"info","event":"Current task name:upload_to_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:48.865921Z","level":"info","event":"Dag name:dag_taskflow2","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:52.097765Z","level":"info","event":"Signals exported to S3 successfully","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:52.143015Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-20T21:42:52.195254Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:52.196967Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-20T21:42:52.198889Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): upload_to_s3>","logger":"task.stdout"}

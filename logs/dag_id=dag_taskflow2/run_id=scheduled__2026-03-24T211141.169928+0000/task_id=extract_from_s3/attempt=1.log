@@ -1,0 +1,13 @@
+{"timestamp":"2026-03-24T21:11:43.542296Z","level":"info","event":"Stats instance was created in PID 7 but accessed in PID 1094. Re-initializing.","logger":"airflow.stats","filename":"stats.py","lineno":57}
+{"timestamp":"2026-03-24T21:11:45.990653Z","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-03-24T21:11:46.007289Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/etl_3.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-03-24T21:11:46.860760Z","level":"warning","event":"The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_3.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-24T21:11:46.861440Z","level":"warning","event":"The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.","category":"DeprecatedImportWarning","filename":"/opt/airflow/dags/etl_3.py","lineno":1,"logger":"py.warnings"}
+{"timestamp":"2026-03-24T21:11:47.003481Z","level":"info","event":"Task instance is in running state","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:47.004542Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.QUEUED","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:47.007346Z","level":"info","event":"Current task name:extract_from_s3","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:47.016934Z","level":"info","event":"Dag name:dag_taskflow2","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:49.208520Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.decorators.python._PythonDecoratedOperator","filename":"python.py","lineno":230}
+{"timestamp":"2026-03-24T21:11:49.413832Z","level":"info","event":"Task instance in success state","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:49.430470Z","level":"info","event":" Previous state of the Task instance: TaskInstanceState.RUNNING","logger":"task.stdout"}
+{"timestamp":"2026-03-24T21:11:49.440787Z","level":"info","event":"Task operator:<Task(_PythonDecoratedOperator): extract_from_s3>","logger":"task.stdout"}

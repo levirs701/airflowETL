@@ -1,0 +1,6 @@
+AWS_ACCESS_KEY_ID = 'AKIARZ2UZEUWQOTBZJF2'
+AWS_SECRET_ACCESS_KEY = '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'
+BUCKET_NAME = 'bucket.levi701'
+REGION_NAME = 'us-east-2'
+OBJECT_NAME = 'primeradata'
+OBJECT_NAME2 = 'olist_order_items_dataset'
