@@ -1,4 +1,3 @@
-Markdown
 # 🚀 Airflow AWS ETL Pipeline
 
 Este es un pipeline de ingeniería de datos (ETL) orquestado con **Apache Airflow** y ejecutado localmente mediante **Docker Compose**. El flujo automatiza la extracción de datos, realiza transformaciones cruzando múltiples conjuntos de datos utilizando **Python** y **Pandas**, y finalmente carga el resultado procesado en un bucket de **Amazon S3**.
@@ -34,7 +33,8 @@ Asegúrate de tener instalado en tu máquina:
 Para que Airflow pueda conectarse a tu S3 sin exponer tus claves en el código, configuramos variables de entorno. 
 
 Crea un archivo `.env` en la raíz de este proyecto (al mismo nivel de tu `docker-compose.yaml`) y añade:
-```env
+
+```text
 AWS_ACCESS_KEY_ID=tu_access_key
 AWS_SECRET_ACCESS_KEY=tu_secret_key
 AWS_DEFAULT_REGION=tu_region_aws
