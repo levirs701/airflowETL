@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>levirs701 | Data Engineer Portfolio</title>
+    <!-- Tailwind CSS para diseño moderno e interactivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para iconos estéticos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-teal-500 selection:text-slate-900">
+
+    <!-- Navegación -->
+    <nav class="border-b border-slate-800 bg-slate-950/50 backdrop-blur sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="font-mono text-teal-400 font-bold">&lt;levirs701 /&gt;</span>
+            <div class="flex gap-6 text-sm font-medium text-slate-400">
+                <a href="#pipeline" class="hover:text-teal-400 transition">Proyecto</a>
+                <a href="https://github.com/levirs701" target="_blank" class="hover:text-teal-400 transition flex items-center gap-1">
+                    <i data-lucide="github" class="w-4 h-4"></i> GitHub
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        
+        <!-- Header del Portafolio -->
+        <header class="mb-16">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 text-teal-400 text-xs font-semibold mb-4 border border-teal-500/20">
+                <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span> Data Engineer / DevOps
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-4 bg-gradient-to-r from-teal-400 via-emerald-400 to-cyan-500 bg-clip-text text-transparent">
+                Airflow AWS ETL Pipeline
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl leading-relaxed">
+                Diseño y desarrollo de un pipeline robusto de extracción, transformación y carga (ETL) automatizado, utilizando contenedores portables y almacenamiento en la nube de Amazon S3.
+            </p>
+        </header>
+
+        <!-- Tarjetas de Tecnologías -->
+        <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center gap-3">
+                <div class="p-2 bg-slate-900 text-teal-400 rounded-lg"><i data-lucide="wind"></i></div>
+                <div><p class="text-xs text-slate-500">Orquestador</p><h4 class="font-semibold text-sm">Apache Airflow</h4></div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center gap-3">
+                <div class="p-2 bg-slate-900 text-teal-400 rounded-lg"><i data-lucide="cloud"></i></div>
+                <div><p class="text-xs text-slate-500">Almacenamiento</p><h4 class="font-semibold text-sm">Amazon S3</h4></div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center gap-3">
+                <div class="p-2 bg-slate-900 text-teal-400 rounded-lg"><i data-lucide="box"></i></div>
+                <div><p class="text-xs text-slate-500">Portabilidad</p><h4 class="font-semibold text-sm">Docker Compose</h4></div>
+            </div>
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 flex items-center gap-3">
+                <div class="p-2 bg-slate-900 text-teal-400 rounded-lg"><i data-lucide="code-2"></i></div>
+                <div><p class="text-xs text-slate-500">Lenguaje</p><h4 class="font-semibold text-sm">Python / Pandas</h4></div>
+            </div>
+        </section>
+
+        <!-- Contenido Técnico Principal -->
+        <div id="pipeline" class="space-y-12">
+            
+            <!-- Arquitectura -->
+            <section class="space-y-4">
+                <h2 class="text-2xl font-bold flex items-center gap-2 border-b border-slate-800 pb-2 text-slate-200">
+                    <i data-lucide="git-branch" class="text-teal-400"></i> Arquitectura del Pipeline (DAG)
+                </h2>
+                <div class="grid md:grid-cols-2 gap-6 pt-4">
+                    <div class="space-y-4">
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            El pipeline de datos orquestado consta de tareas modulares diseñadas para aislar fallas y garantizar la consistencia en cada paso del proceso:
+                        </p>
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="text-teal-400 w-5 h-5 shrink-0"></i> <span><strong>start:</strong> Verificación de estado de recursos e infraestructura.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="text-teal-400 w-5 h-5 shrink-0"></i> <span><strong>extract_data:</strong> Descarga de fuentes base crudas.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="text-teal-400 w-5 h-5 shrink-0"></i> <span><strong>transform_data:</strong> Cruce de tablas (joins), limpieza y enriquecimiento de la data.</span></li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="text-teal-400 w-5 h-5 shrink-0"></i> <span><strong>upload_to_s3:</strong> Carga optimizada hacia AWS S3 mediante conexiones seguras.</span></li>
+                        </ul>
+                    </div>
+                    <div class="p-6 bg-slate-950 rounded-xl border border-slate-800 flex flex-col justify-between">
+                        <h3 class="font-bold text-sm text-slate-300 mb-2">📁 Estructura del Proyecto</h3>
+                        <pre class="font-mono text-xs text-teal-300 leading-relaxed">
+airflowETL/
+├── dags/          # DAGs de Airflow (.py)
+├── config/        # Configuraciones de entorno
+├── logs/          # Logs del scheduler
+├── data/          # Datos de prueba
+├── Dockerfile     # Imagen personalizada
+└── docker-compose.yaml</pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ejecución Local -->
+            <section class="space-y-4">
+                <h2 class="text-2xl font-bold flex items-center gap-2 border-b border-slate-800 pb-2 text-slate-200">
+                    <i data-lucide="terminal" class="text-teal-400"></i> Despliegue y Ejecución Local
+                </h2>
+                <p class="text-slate-400 text-sm">Para levantar el orquestador localmente de forma segura, se configura un archivo de entorno:</p>
+                
+                <div class="p-4 bg-slate-950 rounded-lg border border-slate-800 font-mono text-xs text-slate-300 space-y-1">
+                    <p class="text-slate-500"># 1. Crear archivo .env en la raíz</p>
+                    <p>AWS_ACCESS_KEY_ID="tu_access_key"</p>
+                    <p>AWS_SECRET_ACCESS_KEY="tu_secret_key"</p>
+                    <p>AWS_DEFAULT_REGION="us-east-2"</p>
+                    <p>BUCKET_NAME="bucket.levi701"</p>
+                </div>
+
+                <div class="p-4 bg-slate-950 rounded-lg border border-slate-800 font-mono text-xs text-slate-300 space-y-1">
+                    <p class="text-slate-500 font-bold"># 2. Inicializar y levantar Docker Compose</p>
+                    <p class="text-teal-400">docker compose up -d --build</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-20 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            <p>© 2026 levirs701. Desarrollado con pasión técnica.</p>
+        </footer>
+
+    </main>
+
+    <!-- Inicializar Iconos -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
